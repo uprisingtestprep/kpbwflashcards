@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "kv_koronar",
+  "front": "Troponin: Anstiegszeit nach Infarkt",
+  "back": "Anstieg etwa 3 bis 4 Stunden nach Beginn, bleibt bis zu 14 Tage erhöht."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Definition STEMI",
+  "back": "Akutes Koronarsyndrom mit persistierender ST-Hebung im EKG, meist durch kompletten Gefäßverschluss."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Definition NSTEMI",
+  "back": "ACS ohne ST-Hebung, aber mit Troponinanstieg als Zeichen einer Myokardnekrose."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Instabile Angina: Troponin",
+  "back": "Normal. Sie wird über neu aufgetretene, zunehmende oder Ruhe-Beschwerden definiert."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ST-Hebung in V2 bis V4",
+  "back": "Vorderwandinfarkt, meist durch Verschluss des RIVA."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ST-Hebung in II, III, aVF",
+  "back": "Inferiorer Infarkt, meist durch Verschluss der rechten Kranzarterie."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ST-Hebung in I, aVL, V5, V6",
+  "back": "Lateralwandinfarkt, meist R. circumflexus oder Diagonalast."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ST-Senkung in V1 bis V3 mit hoher R-Zacke",
+  "back": "Verdacht auf Hinterwandinfarkt, Ableitungen V7 bis V9 ergänzen."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Zusatzableitung bei Hypotonie nach Hinterwandinfarkt",
+  "back": "V4R zum Nachweis einer rechtsventrikulären Beteiligung."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Rechtsherzinfarkt: Vorsicht bei",
+  "back": "Nitraten und Diuretika, da der rechte Ventrikel vorlastabhängig ist; Volumen vorsichtig geben."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Zeitziel primäre PCI bei STEMI",
+  "back": "Innerhalb von 120 Minuten nach Diagnose, im PCI-Zentrum höchstens 60 Minuten."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Fibrinolyse beim STEMI",
+  "back": "Wenn PCI nicht innerhalb von 120 Minuten möglich ist, Beginn innerhalb von 10 Minuten nach Diagnose."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Absolute Kontraindikation der Lyse",
+  "back": "Frühere intrakranielle Blutung, ischämischer Schlaganfall in den letzten 6 Monaten, aktive Blutung, Aortendissektion."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ASS beim ACS: Wirkung",
+  "back": "Irreversible Hemmung der Cyclooxygenase der Thrombozyten und damit der Thromboxan-Bildung."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "P2Y12-Hemmer nach ACS",
+  "back": "Prasugrel oder Ticagrelor bevorzugt, Clopidogrel als Alternative."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Prasugrel Kontraindikation",
+  "back": "Früherer Schlaganfall oder TIA."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Dauer der Doppelplättchenhemmung nach ACS",
+  "back": "Standard 12 Monate, bei hohem Blutungsrisiko kürzer."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Nitrate: Kontraindikation",
+  "back": "PDE-5-Hemmer in den letzten 24 Stunden (Tadalafil 48 Stunden), schwere Aortenstenose, RV-Infarkt, Hypotonie."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Sauerstoff beim ACS",
+  "back": "Nur bei Sättigung unter 90 Prozent."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "LDL-Ziel nach ACS",
+  "back": "Unter 55 mg/dl und Reduktion um mindestens 50 Prozent."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Papillarmuskelabriss",
+  "back": "Akute Mitralinsuffizienz mit neuem Systolikum und Lungenödem, meist nach Hinterwandinfarkt."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Ventrikelseptumruptur",
+  "back": "Neues lautes holosystolisches Geräusch und Schock 3 bis 5 Tage nach Infarkt."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Dressler-Syndrom",
+  "back": "Perikarditis mit Fieber und Pleuraerguss Wochen nach Infarkt, Therapie mit ASS."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Killip-Klassifikation",
+  "back": "I keine Stauung, II basale Rasselgeräusche, III Lungenödem, IV kardiogener Schock."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Katecholamin im kardiogenen Schock",
+  "back": "Noradrenalin, begleitend frühe Revaskularisation."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "CCS-Klassifikation der Angina",
+  "back": "Klasse I bis IV nach Belastbarkeit; IV bedeutet Beschwerden bei geringster Belastung oder in Ruhe."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Prinzmetal-Angina",
+  "back": "Koronarspasmus mit Ruhebeschwerden und vorübergehender ST-Hebung, Therapie mit Kalziumantagonisten."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Wellens-Zeichen",
+  "back": "Tiefe oder biphasische T-Negativierung in V2/V3, Hinweis auf kritische proximale RIVA-Stenose."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "ST-Hebung in aVR mit diffusen Senkungen",
+  "back": "Verdacht auf Hauptstammstenose oder Mehrgefäßerkrankung."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Takotsubo-Kardiomyopathie",
+  "back": "Meist stressausgelöst, apikale Ballonierung, unauffällige Koronararterien."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "FFR-Grenzwert",
+  "back": "Unter 0,80 bedeutet funktionell relevante Stenose."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Betablocker und Kokain",
+  "back": "Zunächst meiden wegen ungehinderter alpha-Wirkung und Spasmusrisiko."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Antikoagulation bei eGFR 25 im NSTEMI",
+  "back": "Unfraktioniertes Heparin, da niedermolekulare Heparine renal eliminiert werden."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Ivabradin: Voraussetzung",
+  "back": "Sinusrhythmus; bei Vorhofflimmern wirkungslos."
+ },
+ {
+  "domain": "kv_koronar",
+  "front": "Kontrastmittel und Metformin",
+  "back": "Bei eingeschränkter Nierenfunktion pausieren wegen Laktatazidose-Risiko."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "NYHA-Klassifikation: Stadien I bis IV",
+  "back": "I: keine Einschränkung. II: Beschwerden bei stärkerer Belastung. III: Beschwerden bei leichter Belastung. IV: Beschwerden in Ruhe."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Ejektionsfraktion bei HFrEF, HFmrEF und HFpEF",
+  "back": "HFrEF: 40 Prozent oder weniger. HFmrEF: 41 bis 49 Prozent. HFpEF: 50 Prozent oder mehr."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Vier Säulen der Therapie bei HFrEF",
+  "back": "ACE-Hemmer oder ARNI, Betablocker, Mineralokortikoidrezeptorantagonist und SGLT2-Hemmer."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Wartezeit zwischen ACE-Hemmer und Sacubitril/Valsartan",
+  "back": "Mindestens 36 Stunden Abstand wegen des Angioödemrisikos."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Betablocker mit Prognosevorteil bei HFrEF",
+  "back": "Bisoprolol, Carvedilol, Metoprololsuccinat und Nebivolol."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Kontrollen unter MRA (Spironolacton, Eplerenon)",
+  "back": "Kalium und Kreatinin vor Beginn, nach etwa einer Woche und danach regelmäßig. Pausieren bei Kalium über 5,5 mmol/l."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Ivabradin: wann einsetzen?",
+  "back": "Bei Sinusrhythmus und Ruhefrequenz ab 70/min trotz maximal verträglicher Betablocker bei HFrEF."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Erstmaßnahmen beim kardialen Lungenödem",
+  "back": "Oberkörper hoch, Sauerstoff, Furosemid intravenös, bei ausreichendem Blutdruck Nitrat, bei Bedarf NIV."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "NT-proBNP in der Akutdiagnostik",
+  "back": "Unter 300 pg/ml macht akute Herzinsuffizienz unwahrscheinlich. Hohe Werte sind unspezifisch (Niereninsuffizienz, Alter)."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Warnzeichen der Herzinsuffizienz-Dekompensation im Alltag",
+  "back": "Gewichtszunahme von mehr als 2 kg in drei Tagen, zunehmende Ödeme und Luftnot."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Klassische Trias der Aortenstenose",
+  "back": "Angina pectoris, Synkope und Belastungsdyspnoe."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Auskultation bei Aortenstenose",
+  "back": "Raues Crescendo-Decrescendo-Systolikum im 2. ICR rechts, Fortleitung in die Karotiden."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Kriterien einer schweren Aortenstenose im Echo",
+  "back": "Klappenfläche unter 1,0 cm², mittlerer Gradient ab 40 mmHg oder Spitzengeschwindigkeit über 4 m/s."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Auskultation und Zeichen bei Aorteninsuffizienz",
+  "back": "Diastolisches Decrescendo-Geräusch, große Blutdruckamplitude, Quincke-Kapillarpuls."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Zeichen der Mitralstenose",
+  "back": "Paukender 1. Herzton, Mitralöffnungston, diastolisches Rumpeln, Vorhofflimmern, Ursache oft rheumatisch."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Auskultation bei Mitralinsuffizienz",
+  "back": "Holosystolisches Geräusch an der Herzspitze, Fortleitung in die Axilla."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Antikoagulation bei Mitralstenose mit Vorhofflimmern",
+  "back": "Vitamin-K-Antagonist, NOAK sind hier nicht empfohlen."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Duke-Kriterien: Zeichen der Endokarditis",
+  "back": "Positive Blutkulturen, Echonachweis einer Vegetation, Fieber, Embolien, Osler-Knötchen, Janeway-Läsionen, Roth-Flecken."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Häufigster Erreger der Endokarditis bei i.v.-Drogengebrauch",
+  "back": "Staphylococcus aureus, meist an der Trikuspidalklappe."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Endokarditisprophylaxe: wann?",
+  "back": "Bei Klappenprothese, früherer Endokarditis und bestimmten angeborenen Herzfehlern vor Zahneingriffen mit Gingivamanipulation."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Dilatative Kardiomyopathie: Ursachen",
+  "back": "Alkohol, Virusmyokarditis, Toxine, genetische Ursachen, Peripartum."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Hypertrophe Kardiomyopathie: Zeichen und Gefahr",
+  "back": "Meist autosomal dominant, Septumhypertrophie, plötzlicher Herztod bei jungen Sportlern. Systolikum nimmt bei Valsalva zu."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Therapie der HOCM",
+  "back": "Betablocker oder Verapamil, Vermeidung von Vasodilatatoren und hohen Diuretikadosen, ICD bei hohem Risiko."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Restriktive Kardiomyopathie: typische Ursachen",
+  "back": "Amyloidose, Sarkoidose, Hämochromatose, Endomyokardfibrose."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Takotsubo-Syndrom: Merkmale",
+  "back": "Meist postmenopausale Frau, emotionaler Stress, ST-Hebung, unauffällige Koronarien, Spitzenballonierung."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Beck-Trias bei Perikardtamponade",
+  "back": "Hypotonie, gestaute Halsvenen, leise Herztöne."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Therapie der akuten Perikarditis",
+  "back": "NSAR oder ASS plus Colchicin, Schonung. Ausschluss eines Myokardinfarkts."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "ICD zur Primärprophylaxe: Voraussetzungen",
+  "back": "EF 35 Prozent oder weniger trotz mindestens drei Monaten optimaler Therapie, NYHA II bis III, Lebenserwartung über ein Jahr."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "CRT: Indikation",
+  "back": "EF 35 Prozent oder weniger, Linksschenkelblock mit QRS-Dauer ab etwa 150 ms, Symptome trotz optimaler Therapie."
+ },
+ {
+  "domain": "kv_herz_klappen",
+  "front": "Medikamente, die bei HFrEF zu vermeiden sind",
+  "back": "Verapamil und Diltiazem, NSAR, Klasse-I-Antiarrhythmika, Thiazolidindione."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Was bedeutet das C im CHA2DS2-VASc-Score?",
+  "back": "Congestive heart failure (Herzinsuffizienz oder reduzierte LVEF), 1 Punkt."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Welche Faktoren zählen im CHA2DS2-VASc-Score je 2 Punkte?",
+  "back": "Alter ab 75 Jahren sowie ein früherer Schlaganfall, TIA oder Thromboembolie."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Welche Faktoren zählen im CHA2DS2-VASc-Score je 1 Punkt?",
+  "back": "Herzinsuffizienz, Hypertonie, Alter 65 bis 74, Diabetes, Gefäßerkrankung und weibliches Geschlecht."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wann sind DOAK bei Vorhofflimmern nicht zugelassen?",
+  "back": "Bei mechanischen Herzklappen und bei mittel- bis hochgradiger Mitralstenose. Dort wird ein Vitamin-K-Antagonist verwendet."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Apixaban: wann wird auf 2,5 mg zweimal täglich reduziert?",
+  "back": "Wenn mindestens zwei von drei Kriterien zutreffen: Alter ab 80 Jahren, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Was gilt vor einer Kardioversion bei Vorhofflimmern über 48 Stunden?",
+  "back": "Entweder drei Wochen wirksame Antikoagulation oder Ausschluss eines Thrombus per transösophagealer Echokardiografie. Danach mindestens vier Wochen Antikoagulation."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Therapie bei instabilem Vorhofflimmern mit Schock oder Angina?",
+  "back": "Synchronisierte elektrische Kardioversion."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Warum sind Verapamil und Diltiazem bei HFrEF zu meiden?",
+  "back": "Sie wirken negativ inotrop und können die Herzinsuffizienz verschlechtern."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Welche Medikamente sind bei präexzitiertem Vorhofflimmern (WPW) kontraindiziert?",
+  "back": "AV-Knoten-Blocker wie Verapamil, Digoxin, Betablocker und Adenosin, weil die Überleitung über die akzessorische Bahn beschleunigt werden kann."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wofür steht HAS-BLED?",
+  "back": "Score für beeinflussbare Blutungsrisiken (Hypertonie, Nieren- oder Leberfunktion, Schlaganfall, Blutung, labiler INR, Alter, Medikamente oder Alkohol). Ein hoher Wert verbietet die Antikoagulation nicht."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wichtige Nebenwirkungen von Amiodaron?",
+  "back": "Schilddrüsenfunktionsstörungen, Lungenfibrose, Lebertoxizität, Hornhautablagerungen, Photosensibilität und QT-Verlängerung."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Warum ist Flecainid bei KHK kontraindiziert?",
+  "back": "Es wirkt proarrhythmisch bei struktureller Herzerkrankung (CAST-Studie) und erhöht die Sterblichkeit."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Zeichen und Begünstigung einer Digitalisintoxikation?",
+  "back": "Übelkeit, Gelbsehen, Bradykardie, AV-Block. Hypokaliämie, Niereninsuffizienz und Hyperkalzämie begünstigen sie. Antidot: Digoxin-Antikörperfragmente."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Erstmaßnahmen bei stabiler AV-Knoten-Reentrytachykardie?",
+  "back": "Vagusmanöver, dann Adenosin 6 mg als schneller Bolus, danach Verapamil oder Betablocker."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Typisches EKG-Bild des Vorhofflatterns?",
+  "back": "Sägezahnmuster der Flatterwellen in II, III und aVF, oft 2:1-Überleitung mit Kammerfrequenz um 150/min."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Therapie der Torsades de pointes?",
+  "back": "Magnesiumsulfat 2 g intravenös, Kaliumausgleich und Absetzen QT-verlängernder Medikamente. Bei Instabilität Defibrillation."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "AV-Block I°: Definition und Therapie?",
+  "back": "PQ-Zeit über 200 ms bei vollständiger Überleitung, meist keine Therapie."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wie unterscheiden sich Wenckebach und Mobitz Typ II?",
+  "back": "Wenckebach: zunehmende PQ-Verlängerung bis zum Ausfall, meist harmlos. Mobitz II: konstantes PQ mit plötzlichem Ausfall, Schrittmacherindikation."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Atropin bei bedrohlicher Bradykardie: Dosierung?",
+  "back": "0,5 mg intravenös, wiederholbar bis maximal 3 mg. Bei Versagen transkutane Stimulation oder Adrenalin-Infusion."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Stabile Kammertachykardie: Therapie?",
+  "back": "Amiodaron 300 mg intravenös unter Monitoring. Bei Instabilität synchronisierte Kardioversion."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wann ist ein ICD zur Sekundärprävention indiziert?",
+  "back": "Nach überlebtem Kammerflimmern oder hämodynamisch relevanter Kammertachykardie ohne reversible Ursache und nicht in den ersten 48 Stunden nach Infarkt."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Grenzwerte der Hypertonie?",
+  "back": "Praxis 140/90 mmHg, Heimmessung und Tagesmittel 135/85 mmHg, 24-Stunden-Mittel 130/80 mmHg."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Hypertensive Dringlichkeit versus Notfall?",
+  "back": "Dringlichkeit: sehr hoher Blutdruck ohne akuten Organschaden, orale Senkung über Stunden. Notfall: mit Organschaden, intravenöse Senkung in Minuten bis Stunden."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wie schnell wird der Blutdruck beim hypertensiven Notfall gesenkt?",
+  "back": "Um höchstens 25 Prozent des MAP in der ersten Stunde. Ausnahme: Aortendissektion mit stärkerer Senkung."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Antihypertensiva in der Schwangerschaft?",
+  "back": "Methyldopa, Labetalol und Nifedipin. ACE-Hemmer und Sartane sind kontraindiziert."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Welche Nebenwirkung ist typisch für ACE-Hemmer?",
+  "back": "Trockener Reizhusten und Angioödem durch Bradykinin, außerdem Hyperkaliämie und Kreatininanstieg."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wann sind ACE-Hemmer bei Nierenarterienstenose gefährlich?",
+  "back": "Bei beidseitiger Stenose (oder Einzelniere) kann die Filtration einbrechen und ein akutes Nierenversagen auftreten."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Welches Medikament ist der vierte Wirkstoff bei resistenter Hypertonie?",
+  "back": "Spironolacton, unter Kontrolle von Kalium und Kreatinin."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Aortenisthmusstenose: Leitbefunde?",
+  "back": "Hypertonie an den Armen, niedrigerer Druck und schwache Pulse an den Beinen, Rippenusuren im Röntgenbild."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Fontaine-Stadien der pAVK?",
+  "back": "I: beschwerdefrei, IIa: Gehstrecke über 200 m, IIb: unter 200 m, III: Ruheschmerz, IV: Nekrose oder Ulkus."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Wann ist der Knöchel-Arm-Index pathologisch?",
+  "back": "Unter 0,9. Werte über 1,3 sprechen für Mediasklerose und sind nicht verwertbar."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Aortendissektion: Stanford A versus B?",
+  "back": "A betrifft die Aorta ascendens und wird notfallmäßig operiert. B betrifft die Aorta descendens und wird meist konservativ behandelt."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Ab welcher Größe wird ein Bauchaortenaneurysma elektiv behandelt?",
+  "back": "Bei Männern ab 5,5 cm, bei Frauen etwa ab 5,0 cm, oder bei Symptomen."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Akuter Arterienverschluss: Leitsymptome und Therapie?",
+  "back": "Schmerz, Blässe, fehlender Puls, Gefühlsstörung, Lähmung. Sofort Heparin und Embolektomie oder Revaskularisation."
+ },
+ {
+  "domain": "kv_rhythmus_hypertonie",
+  "front": "Antidot bei Dabigatran-Blutung?",
+  "back": "Idarucizumab."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "GOLD-Diagnosekriterium der COPD",
+  "back": "Postbronchodilatatorische FEV1/FVC unter 0,70 bei passender Anamnese."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "GOLD-Grade nach FEV1 (Soll)",
+  "back": "Grad 1 mindestens 80 Prozent, Grad 2 50 bis 79, Grad 3 30 bis 49, Grad 4 unter 30 Prozent."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Reversibilitätstest bei Asthma: Kriterium",
+  "back": "Anstieg der FEV1 um mindestens 12 Prozent und mindestens 200 ml nach einem Beta-2-Agonisten."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Peak-Flow-Variabilität bei Asthma",
+  "back": "Tageszeitliche Schwankung von mehr als 20 Prozent spricht für Asthma."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Peak-Flow-Ampel",
+  "back": "Grün: über 80 Prozent des Bestwerts, gelb: 50 bis 80 Prozent, rot: unter 50 Prozent."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Zeichen des lebensbedrohlichen Asthmaanfalls",
+  "back": "Stille Lunge, Zyanose, Bradykardie, Erschöpfung, Bewusstseinsstörung, Peak-Flow unter 33 Prozent."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Akuttherapie des schweren Asthmaanfalls",
+  "back": "Kurz wirksamer Beta-2-Agonist, Ipratropium, systemisches Prednisolon und Sauerstoff nach Zielsättigung."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Zusatztherapie im lebensbedrohlichen Asthmaanfall",
+  "back": "Magnesiumsulfat 2 g intravenös über 20 Minuten."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Sauerstoffziel im Asthmaanfall",
+  "back": "SpO2 von 93 bis 95 Prozent."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Sauerstoffziel bei COPD mit Hyperkapnierisiko",
+  "back": "SpO2 von 88 bis 92 Prozent, Venturi-Maske bevorzugt."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Wirkprinzip von Tiotropium",
+  "back": "Langwirksamer Muskarinrezeptor-Antagonist (LAMA), erweitert die Bronchien."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Biologika bei schwerem Asthma",
+  "back": "Omalizumab (Anti-IgE), Mepolizumab (Anti-IL-5), Dupilumab (Anti-IL-4-Rezeptor)."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Samter-Trias",
+  "back": "Asthma, Nasenpolypen und Intoleranz gegen Cyclooxygenase-Hemmer."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Indikation Langzeit-Sauerstofftherapie",
+  "back": "Ruhe-pO2 höchstens 55 mmHg im stabilen Zustand, bei Cor pulmonale oder Polyglobulie bis 60 mmHg, mindestens 15 Stunden pro Tag."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Indikation NIV bei COPD-Exazerbation",
+  "back": "Akute hyperkapnische Azidose mit pH unter 7,35 trotz Standardtherapie."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Exazerbationstherapie der COPD",
+  "back": "Bronchodilatatoren, Prednisolon 40 mg für 5 Tage, Antibiotikum bei eitrigem Sputum."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Anthonisen-Kriterien",
+  "back": "Zunahme von Dyspnoe, Sputummenge und Sputumpurulenz, Antibiotikum ab Eiterigkeit plus ein weiteres Kriterium."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Alpha-1-Antitrypsin-Mangel",
+  "back": "Erbliches Emphysem im jungen Alter, basal betont, oft mit Lebererkrankung."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Befunde beim Emphysem in der Lungenfunktion",
+  "back": "Erhöhte Totalkapazität und Residualvolumen, erniedrigte CO-Diffusionskapazität."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Restriktive Ventilationsstörung",
+  "back": "Vitalkapazität und Totalkapazität vermindert, FEV1/FVC normal oder erhöht."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Typ-1-Ateminsuffizienz",
+  "back": "Partialinsuffizienz: niedriger pO2 bei normalem oder niedrigem pCO2."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Typ-2-Ateminsuffizienz",
+  "back": "Globalinsuffizienz: niedriger pO2 mit erhöhtem pCO2, Pumpversagen."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Berlin-Definition ARDS: Schweregrade",
+  "back": "Mild 200 bis 300, moderat 100 bis 200, schwer unter 100 mmHg (PaO2/FiO2, PEEP mindestens 5)."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Lungenprotektive Beatmung beim ARDS",
+  "back": "Tidalvolumen 6 ml/kg ideales Körpergewicht, Plateaudruck unter 30 cmH2O."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Bauchlage beim ARDS",
+  "back": "Bei schwerem ARDS mindestens 12 bis 16 Stunden pro Tag, senkt die Letalität."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Nebenwirkungen von Salbutamol",
+  "back": "Tremor, Tachykardie, Hypokaliämie."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Theophyllin: wichtige Eigenschaft",
+  "back": "Geringe therapeutische Breite, Spiegel steigt unter Ciprofloxacin und Makroliden."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Beta-Blocker bei Asthma",
+  "back": "Nicht selektive Betablocker sind kontraindiziert, da sie eine Bronchokonstriktion auslösen."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Roflumilast: Einsatz und Nebenwirkung",
+  "back": "PDE-4-Hemmer bei schwerer COPD mit Bronchitis und Exazerbationen, Gewichtsverlust und Übelkeit."
+ },
+ {
+  "domain": "pu_obstruktiv",
+  "front": "Lippenbremse",
+  "back": "Ausatmen gegen leichten Widerstand verhindert den Kollaps der kleinen Atemwege."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Was bedeutet CRB-65?",
+  "back": "Confusion, Respiratory rate 30/min oder mehr, Blutdruck systolisch unter 90 oder diastolisch 60 oder weniger, Alter ab 65 Jahren. Je ein Punkt, 0 bis 4 Punkte."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Therapie der leichten ambulant erworbenen Pneumonie?",
+  "back": "Aminopenicillin wie Amoxicillin oral. Bei Penicillinallergie Doxycyclin als Alternative."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Urin-Antigentest bei Legionellenverdacht: welche Serogruppe wird erfasst?",
+  "back": "Legionella pneumophila Serogruppe 1. Therapie mit Fluorchinolon oder Makrolid."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Warum wirken Betalaktame nicht bei Mykoplasmen?",
+  "back": "Mykoplasmen haben keine Zellwand. Wirksam sind Doxycyclin und Makrolide."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Wells-Score: Grenzwert im Zwei-Stufen-Modell?",
+  "back": "Über 4 Punkte: Lungenembolie wahrscheinlich, direkt Bildgebung. Bis 4 Punkte: unwahrscheinlich, D-Dimer bestimmen."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Altersadaptierter D-Dimer-Grenzwert?",
+  "back": "Bei Patienten über 50 Jahren: Alter mal 10 µg/l."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Therapie bei hämodynamisch instabiler Lungenembolie?",
+  "back": "Systemische Thrombolyse (zum Beispiel Alteplase) und unfraktioniertes Heparin."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Absolute Kontraindikationen der Lyse bei Lungenembolie (Beispiele)?",
+  "back": "Frühere intrakranielle Blutung, ischämischer Schlaganfall in den letzten 6 Monaten, ZNS-Tumor, aktive Blutung, große Operation oder Trauma in den letzten 3 Wochen."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Notfallmaßnahme bei Spannungspneumothorax?",
+  "back": "Sofortige Entlastung durch Nadeldekompression oder Fingerthorakostomie, danach Thoraxdrainage. Keine Verzögerung durch Röntgen."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Wo wird ein Interkostalraum punktiert?",
+  "back": "Am Oberrand der unteren Rippe, weil das Gefäß-Nerven-Bündel am Unterrand der oberen Rippe verläuft."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Light-Kriterien: Wann ist ein Erguss ein Exsudat?",
+  "back": "Eiweißquotient Erguss zu Serum über 0,5 oder LDH-Quotient über 0,6 oder LDH im Erguss über zwei Drittel der oberen Serumnorm."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Typische Ursache eines beidseitigen Transsudats?",
+  "back": "Herzinsuffizienz, daneben Leberzirrhose, nephrotisches Syndrom. Therapie der Grunderkrankung."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Wann wird ein parapneumonischer Erguss drainiert?",
+  "back": "Bei pH unter 7,2, niedriger Glukose, Eiter oder Keimnachweis (komplizierter Erguss, Empyem)."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Maximale Entnahme bei Pleurapunktion pro Sitzung?",
+  "back": "Etwa 1,5 Liter, sonst droht ein Reexpansionsödem."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Klinik Pleuraerguss?",
+  "back": "Gedämpfter Klopfschall, abgeschwächter Stimmfremitus, aufgehobenes Atemgeräusch über dem Erguss."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Klinik Pneumothorax?",
+  "back": "Hypersonorer Klopfschall, abgeschwächtes oder fehlendes Atemgeräusch, abgeschwächter Stimmfremitus."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Sonografischer Hinweis auf Pneumothorax?",
+  "back": "Aufgehobenes Lungengleiten und Nachweis des Lungenpunktes."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Indikation zur Thorakotomie nach Hämatothorax?",
+  "back": "Initial über 1.500 ml Blut oder anhaltend etwa 200 ml pro Stunde über 2 bis 4 Stunden."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Häufigstes EKG-Zeichen bei Lungenembolie?",
+  "back": "Sinustachykardie. S1Q3T3 und Rechtsschenkelblock sind selten."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Risikoklasse: normotensiv, rechter Ventrikel dilatiert, Troponin erhöht?",
+  "back": "Intermediäres Risiko, hoch. Antikoagulation mit Monitor, Lyse nur bei Verschlechterung."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Rivaroxaban bei Lungenembolie: Dosierung?",
+  "back": "15 mg zweimal täglich über 21 Tage, danach 20 mg einmal täglich."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Apixaban bei Thromboembolie: Dosierung?",
+  "back": "10 mg zweimal täglich über 7 Tage, danach 5 mg zweimal täglich."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Dauer der Antikoagulation bei provozierter Lungenembolie?",
+  "back": "Mindestens 3 Monate. Bei unprovozierter Embolie wird eine Verlängerung erwogen."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Antikoagulation in der Schwangerschaft?",
+  "back": "Niedermolekulares Heparin. Vitamin-K-Antagonisten sind teratogen, DOAK nicht zugelassen."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Antikoagulation bei eGFR unter 30 ml/min?",
+  "back": "Unfraktioniertes Heparin bevorzugt, weil es nicht renal eliminiert wird und antagonisierbar ist."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Zeichen der heparininduzierten Thrombozytopenie?",
+  "back": "Abfall der Thrombozyten um mehr als 50 Prozent zwischen Tag 5 und 14 mit Thrombosen. Heparin absetzen, Argatroban."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Bildgebung bei Kontrastmittelallergie und normalem Röntgenbild?",
+  "back": "Ventilations-Perfusions-Szintigrafie."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "PERC-Regel: Zweck?",
+  "back": "Bei niedriger Vortestwahrscheinlichkeit und erfüllten acht Kriterien kann auf D-Dimer und Bildgebung verzichtet werden."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Berlin-Definition ARDS: Schweregrade?",
+  "back": "Mild PaO2/FiO2 200 bis 300, moderat 100 bis 200, schwer unter 100 mmHg bei PEEP von mindestens 5 mbar."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Lungenprotektive Beatmung: Tidalvolumen?",
+  "back": "Etwa 6 ml pro kg ideales Körpergewicht, Plateaudruck unter 30 mbar."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Nosokomiale Pneumonie: Definition?",
+  "back": "Beginn frühestens 48 Stunden nach Aufnahme."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Aspirationspneumonie: Antibiotikum?",
+  "back": "Aminopenicillin mit Betalaktamase-Inhibitor, zum Beispiel Ampicillin mit Sulbactam."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Klinische Stabilität bei Pneumonie?",
+  "back": "Temperatur bis 37,8 °C, Herzfrequenz bis 100/min, Atemfrequenz bis 24/min, systolisch mindestens 90 mmHg, Sättigung mindestens 90 Prozent."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Pneumokokken-Impfung nach STIKO?",
+  "back": "Standardimpfung ab 60 Jahren, zusätzlich jährliche Influenzaimpfung."
+ },
+ {
+  "domain": "pu_pneumonie_embolie",
+  "front": "Lagerung bei massiver Hämoptyse?",
+  "back": "Seitenlage auf der blutenden Seite, damit die gesunde Lunge belüftet bleibt."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "KDIGO-Kriterium für akutes Nierenversagen (Kreatinin)?",
+  "back": "Anstieg um mindestens 0,3 mg/dl innerhalb von 48 Stunden oder auf das 1,5-Fache innerhalb von 7 Tagen."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "KDIGO-Stadium 3: Kreatinin und Urinmenge?",
+  "back": "Kreatinin mindestens dreifach oder über 4,0 mg/dl, oder Nierenersatztherapie; Urin unter 0,3 ml/kg/h über 24 Stunden oder Anurie über 12 Stunden."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Definition Oligurie und Anurie beim Erwachsenen?",
+  "back": "Oligurie: unter 500 ml Urin pro Tag. Anurie: unter 100 ml Urin pro Tag."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Drei Formen des akuten Nierenversagens nach Ort der Ursache?",
+  "back": "Prärenal (Minderperfusion), renal (Parenchymschaden) und postrenal (Abflusshindernis)."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "FeNa beim prärenalen Nierenversagen?",
+  "back": "Unter 1 Prozent, der Urin ist konzentriert. Bei akuter tubulärer Nekrose liegt sie über 2 Prozent."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Typisches Sediment bei akuter tubulärer Nekrose?",
+  "back": "Braune, granulierte Zylinder (muddy brown casts)."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Erste bildgebende Untersuchung bei akutem Nierenversagen?",
+  "back": "Sonografie der Nieren und Harnblase zum Nachweis eines Harnstaus."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Merkwort AEIOU der Dialyseindikationen?",
+  "back": "Azidose, Elektrolyte (Kalium), Intoxikation, Overload (Überwässerung), Urämie."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Definition der chronischen Nierenkrankheit?",
+  "back": "Nierenschaden oder eingeschränkte GFR über mehr als 3 Monate."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "GFR-Stadien G1 bis G5?",
+  "back": "G1 über 90, G2 60 bis 89, G3a 45 bis 59, G3b 30 bis 44, G4 15 bis 29, G5 unter 15 ml/min/1,73 m²."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Albuminurie-Kategorien A1 bis A3?",
+  "back": "A1 unter 30 mg/g, A2 30 bis 300 mg/g, A3 über 300 mg/g Albumin-Kreatinin-Quotient."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Prophylaxe der kontrastmittelinduzierten Nephropathie?",
+  "back": "Isotone Hydratation und Pausieren von Nephrotoxika wie NSAR."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Metformin und Kontrastmittel?",
+  "back": "Bei eGFR unter 30 oder akutem Nierenversagen pausieren, nach 48 Stunden bei stabiler Funktion wieder ansetzen."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Wann steigt Kreatinin bei Kontrastmittelnephropathie?",
+  "back": "Nach 24 bis 48 Stunden, Gipfel nach etwa 3 bis 5 Tagen."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Triple Whammy?",
+  "back": "ACE-Hemmer oder Sartan plus Diuretikum plus NSAR, erhöht das Risiko für akutes Nierenversagen."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Nephrotoxische Antibiotika, Spiegelkontrolle nötig?",
+  "back": "Aminoglykoside wie Gentamicin sowie Vancomycin."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Nephrotisches Syndrom: Befunde?",
+  "back": "Proteinurie über 3,5 g pro Tag, Hypalbuminämie, Ödeme und Hyperlipidämie."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Nephritisches Syndrom: Zeichen?",
+  "back": "Dysmorphe Erythrozyten, Erythrozytenzylinder, Hypertonie, leichte Proteinurie und eingeschränkte GFR."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Poststreptokokken-Glomerulonephritis: Labor?",
+  "back": "Auftreten 1 bis 3 Wochen nach Infekt, C3 erniedrigt, ASL-Titer erhöht."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Ursache renaler Anämie bei CKD?",
+  "back": "Erythropoetinmangel, Therapie mit ESA nach Eisenausgleich."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "CKD-MBD, typische Laborkonstellation?",
+  "back": "Hyperphosphatämie, Hypokalzämie und sekundärer Hyperparathyreoidismus."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Einnahmezeitpunkt von Phosphatbindern?",
+  "back": "Zu den Mahlzeiten."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Erste Maßnahme bei Hyperkaliämie mit EKG-Veränderungen?",
+  "back": "Calciumgluconat intravenös zur Membranstabilisierung, danach Insulin mit Glukose und Salbutamol."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Rhabdomyolyse: Leitbefunde?",
+  "back": "Dunkler Urin, positiver Blutstreifen ohne Erythrozyten im Sediment, stark erhöhte CK; Therapie ist forcierte Volumengabe."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Therapie des hepatorenalen Syndroms?",
+  "back": "Terlipressin plus Albumin, Diuretika und Nephrotoxika pausieren."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Hämolytisch-urämisches Syndrom: Trias?",
+  "back": "Hämolytische Anämie mit Fragmentozyten, Thrombozytopenie und akutes Nierenversagen, häufig nach EHEC."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Verhalten bei Dialysefistel?",
+  "back": "Am Fistelarm kein Blutdruck, keine Blutentnahme, keine Infusion; Schwirren täglich tasten."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Diagnose Peritonitis bei Peritonealdialyse?",
+  "back": "Trübes Dialysat mit über 100 Leukozyten pro Mikroliter, davon über 50 Prozent Neutrophile."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Zusatzrisiko bei polyzystischer Nierenerkrankung ADPKD?",
+  "back": "Intrakranielle Aneurysmen, außerdem Leberzysten und Hypertonie."
+ },
+ {
+  "domain": "ne_niere",
+  "front": "Dysäquilibrium-Syndrom, Ursache?",
+  "back": "Zu rasche Harnstoffentfernung bei der ersten Dialyse, Wasser strömt ins Gehirn: Hirnödem mit Kopfschmerz und Krämpfen."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normbereich Natrium im Serum",
+  "back": "135 bis 145 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normbereich Kalium im Serum",
+  "back": "3,5 bis 5,0 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normbereich Kalzium gesamt im Serum",
+  "back": "Etwa 2,2 bis 2,6 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Korrigiertes Kalzium bei Hypoalbuminämie",
+  "back": "Ca (mmol/l) + 0,02 mal (40 minus Albumin in g/l)."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normbereich Magnesium im Serum",
+  "back": "Etwa 0,7 bis 1,0 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Wie schnell darf Natrium bei chronischer Hyponatriämie höchstens steigen?",
+  "back": "Etwa 8 bis 10 mmol/l in 24 Stunden, sonst droht ein osmotisches Demyelinisierungssyndrom."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Therapie der schweren symptomatischen Hyponatriämie",
+  "back": "150 ml 3-prozentige NaCl-Lösung über etwa 20 Minuten, bei Bedarf wiederholen, Natrium eng kontrollieren."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Kriterien des SIADH",
+  "back": "Hypoosmolare Hyponatriämie, Euvolämie, Urinosmolalität über 100 mosm/kg, Urin-Natrium über 30 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Freies Wasserdefizit bei Hypernatriämie",
+  "back": "KG mal 0,6 mal (Na/140 minus 1), Ausgleich über 48 bis 72 Stunden."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Berechnete Serumosmolalität",
+  "back": "2 mal Natrium plus Glukose plus Harnstoff (mmol/l). Die effektive Osmolalität (Tonizität) enthält keinen Harnstoff."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Pseudohyponatriämie",
+  "back": "Niedriges gemessenes Natrium bei normaler Osmolalität durch Hyperlipidämie oder Paraproteinämie."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Natriumkorrektur bei Hyperglykämie",
+  "back": "Pro 100 mg/dl Glukose über 100 sinkt Natrium um etwa 1,6 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Typische EKG-Zeichen der Hyperkaliämie",
+  "back": "Hohe, spitze T-Wellen, flache P-Welle, verbreiterter QRS-Komplex, später Sinuswellenform."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Erste Maßnahme bei Hyperkaliämie mit EKG-Veränderung",
+  "back": "Kalziumglukonat 10 Prozent intravenös zur Membranstabilisierung."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Kalium in die Zelle verschieben",
+  "back": "Insulin mit Glukose, Salbutamol inhalativ, bei Azidose auch Natriumbikarbonat."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Kalium aus dem Körper entfernen",
+  "back": "Schleifendiuretika, Kaliumbinder, Hämodialyse."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "EKG-Zeichen der Hypokaliämie",
+  "back": "Abgeflachte T-Welle, U-Welle, ST-Senkung, QT-U-Verlängerung."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Maximale Kaliumzufuhr zentral",
+  "back": "Bis etwa 20 mmol pro Stunde unter EKG-Monitoring."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Pseudohyperkaliämie",
+  "back": "Falsch hoher Wert durch Hämolyse oder Stauung bei der Blutentnahme."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Hypokalzämie: klinische Zeichen",
+  "back": "Parästhesien, Tetanie, Chvostek- und Trousseau-Zeichen, verlängertes QT-Intervall."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Therapie der symptomatischen Hypokalzämie",
+  "back": "Kalziumglukonat langsam intravenös unter EKG-Überwachung."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Therapie der Hyperkalzämie",
+  "back": "Hydratation mit isotoner NaCl-Lösung, Bisphosphonate, Calcitonin, Ursache behandeln."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Häufige Ursachen der Hyperkalzämie",
+  "back": "Primärer Hyperparathyreoidismus und Tumorerkrankungen."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Hypomagnesiämie: Folgen",
+  "back": "Refraktäre Hypokaliämie, Tetanie, Torsade de pointes."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Torsade de pointes: Akuttherapie",
+  "back": "Magnesiumsulfat 2 g intravenös, QT-verlängernde Medikamente absetzen, Elektrolyte korrigieren."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Refeeding-Syndrom",
+  "back": "Abfall von Phosphat, Kalium und Magnesium bei Ernährungsbeginn nach Mangelernährung, Thiamin vorab geben."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normaler arterieller pH und pCO2",
+  "back": "pH 7,35 bis 7,45 und pCO2 35 bis 45 mmHg."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Normales Bikarbonat",
+  "back": "22 bis 26 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Anionenlücke berechnen",
+  "back": "Natrium minus Chlorid minus Bikarbonat, normal etwa 8 bis 12 mmol/l."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Ursachen einer metabolischen Azidose mit hoher Anionenlücke",
+  "back": "Laktat, Ketone, Urämie, Toxine wie Methanol, Ethylenglykol und Salicylat."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Metabolische Azidose mit normaler Anionenlücke",
+  "back": "Bikarbonatverlust bei Durchfall oder renaler tubulärer Azidose, hyperchlorämisch."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Winter-Formel",
+  "back": "Erwarteter pCO2 = 1,5 mal Bikarbonat + 8, plus oder minus 2."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Ursachen einer metabolischen Alkalose",
+  "back": "Erbrechen, Diuretika, Hyperaldosteronismus, Chloridmangel."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Respiratorische Azidose: Ursachen",
+  "back": "Hypoventilation, COPD, Opioidüberdosierung, neuromuskuläre Erkrankungen."
+ },
+ {
+  "domain": "ne_elektrolyte_sbh",
+  "front": "Respiratorische Alkalose: Ursachen",
+  "back": "Hyperventilation bei Angst, Schmerz, Fieber, Lungenembolie oder Höhe."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Diagnosekriterien Diabetes mellitus (Nüchtern, oGTT, HbA1c)",
+  "back": "Nüchternplasmaglukose ab 126 mg/dl, 2-Stunden-oGTT-Wert ab 200 mg/dl, HbA1c ab 6,5 Prozent. Bei Symptomen genügt ein Gelegenheitswert ab 200 mg/dl."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Gestörte Nüchternglukose: Bereich?",
+  "back": "100 bis 125 mg/dl nüchtern. Sie gehört wie die gestörte Glukosetoleranz (oGTT 140 bis 199 mg/dl) zum Prädiabetes."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Wie lange bildet der HbA1c die Glukose ab?",
+  "back": "Etwa acht bis zwölf Wochen. Falsch niedrig bei Hämolyse und Blutverlust, falsch hoch teils bei Eisenmangel."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Umrechnung Glukose mmol/l in mg/dl",
+  "back": "Multiplikation mit etwa 18. Beispiel: 7,0 mmol/l entsprechen etwa 126 mg/dl."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Autoantikörper bei Typ-1-Diabetes",
+  "back": "GAD-, IA-2-, ZnT8- und Inselzell-Antikörper, begleitet von niedrigem C-Peptid als Zeichen des Insulinmangels."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Metformin: Kontraindikation und Dosisgrenze bei Nierenfunktion",
+  "back": "Kontraindiziert bei eGFR unter 30 ml/min. Bei eGFR 30 bis 44 wird die Dosis reduziert (meist höchstens 1000 mg/Tag)."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Metformin: wichtigste Nebenwirkungen",
+  "back": "Magen-Darm-Beschwerden, Vitamin-B12-Mangel bei Langzeitgabe, selten Laktatazidose."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "SGLT2-Hemmer: typische Nebenwirkungen",
+  "back": "Genitalmykosen und Harnwegsinfekte, Volumenmangel, selten euglykämische Ketoazidose und Fournier-Gangrän."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "SGLT2-Hemmer vor Operation",
+  "back": "Einige Tage vor geplanten Eingriffen pausieren, wegen Ketoazidose-Gefahr bei Nüchternheit."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Zusätzlicher Nutzen von SGLT2-Hemmern",
+  "back": "Senken Krankenhausaufnahmen bei Herzinsuffizienz und verlangsamen die Progression chronischer Nierenerkrankung."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "GLP-1-Rezeptoragonisten: Wirkung und Kontraindikation",
+  "back": "Senken Glukose, Gewicht und kardiovaskuläres Risiko. Kontraindiziert bei medullärem Schilddrüsenkarzinom und MEN 2."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Sulfonylharnstoffe: Hauptrisiko",
+  "back": "Hypoglykämie, besonders bei Niereninsuffizienz und im Alter, mit protrahiertem Verlauf."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Pioglitazon: Kontraindikation",
+  "back": "Herzinsuffizienz wegen Wasserretention und Ödemen."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Acarbose und Hypoglykämie",
+  "back": "Behandlung mit reiner Glukose, da Haushaltszucker durch die Hemmung der Disaccharidspaltung verzögert wirkt."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Einstieg Basalinsulin bei Typ 2",
+  "back": "Etwa 10 IE oder 0,1 bis 0,2 IE/kg Basalinsulin abends, Titration nach dem Nüchternblutzucker."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Spritz-Ess-Abstand",
+  "back": "Humaninsulin etwa 20 bis 30 Minuten vor dem Essen, schnelle Analoga direkt zur Mahlzeit."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "1800er-Regel",
+  "back": "1800 geteilt durch die Tagesgesamtdosis ergibt den Blutzuckerabfall in mg/dl pro IE schnelles Insulin."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Dawn-Phänomen",
+  "back": "Morgendlicher Anstieg der Glukose durch Cortisol und Wachstumshormon bei normalen Nachtwerten."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Lipohypertrophie",
+  "back": "Fettgewebsverdickung durch wiederholte Injektionen an derselben Stelle mit schwankender Insulinresorption. Injektionsstellen wechseln."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Insulinpumpe fällt aus: Gefahr",
+  "back": "Rasche Ketoazidose, weil kein Depot besteht. Sofort mit dem Pen spritzen und Ketone prüfen."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Hypoglykämie: Definition",
+  "back": "Glukose unter 70 mg/dl (3,9 mmol/l). Schwer, wenn Fremdhilfe nötig ist."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Therapie bei wacher Hypoglykämie",
+  "back": "15 bis 20 g schnell resorbierbare Kohlenhydrate wie Traubenzucker, Kontrolle nach 15 Minuten."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Therapie bei bewusstloser Hypoglykämie",
+  "back": "Mit i.v.-Zugang Glukose intravenös, sonst 1 mg Glukagon intramuskulär oder subkutan. Nichts oral geben."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "DKA: Diagnosekriterien",
+  "back": "Hyperglykämie (meist über 250 mg/dl), pH unter 7,3, Bikarbonat unter 18 mmol/l und Ketonämie."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "DKA: Erstmaßnahme",
+  "back": "Volumentherapie, meist 1000 bis 1500 ml Vollelektrolytlösung in der ersten Stunde."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "DKA: Kalium und Insulin",
+  "back": "Bei Kalium unter 3,3 mmol/l zuerst ersetzen. Insulin ab 3,3 mmol/l mit etwa 0,1 IE/kg/h, Kalium zusetzen."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "DKA: Bikarbonat",
+  "back": "Nur bei pH unter 6,9 zu erwägen, sonst nicht routinemäßig."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "DKA beim Kind: gefürchtete Komplikation",
+  "back": "Zerebralödem mit Kopfschmerz, Bewusstseinsminderung und Bradykardie. Infusion verlangsamen, osmotisch behandeln."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Anionenlücke",
+  "back": "Natrium minus Chlorid minus Bikarbonat. Erhöht bei Ketoazidose durch Ketoanionen."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "HHS: Kriterien",
+  "back": "Glukose über 600 mg/dl, Osmolalität über 320 mosm/kg, pH über 7,3, kaum Ketone."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Effektive Osmolalität",
+  "back": "2 mal Natrium (mmol/l) plus Glukose (mg/dl) geteilt durch 18."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Korrigiertes Natrium bei Hyperglykämie",
+  "back": "Je 100 mg/dl Glukose über 100 steigt das Natrium um etwa 1,6 mmol/l."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Diabetischer Fuß: neuropathisch versus ischämisch",
+  "back": "Neuropathisch warm, trocken, Pulse tastbar, schmerzarm. Ischämisch kalt, blass, pulslos mit Ruheschmerz."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "ABI über 1,3 bei Diabetes",
+  "back": "Hinweis auf Mediasklerose mit falsch hohem Wert. Zehendruck oder Duplex ergänzen."
+ },
+ {
+  "domain": "en_diabetes",
+  "front": "Gestationsdiabetes: oGTT-Grenzwerte",
+  "back": "75-g-oGTT: nüchtern 92, nach 1 Stunde 180, nach 2 Stunden 153 mg/dl. Ein erreichter Wert genügt."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Leitbefunde bei Morbus Basedow?",
+  "back": "Hyperthyreose mit TRAK-Antikörpern, diffuse Mehrspeicherung in der Szintigrafie, oft endokrine Orbitopathie."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Was zeigt ein heißer Knoten im Szintigramm?",
+  "back": "Eine autonome Hormonproduktion (Autonomie) mit supprimiertem TSH. Therapie: Radiojod oder Operation."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Gefährliche Nebenwirkung von Thiamazol?",
+  "back": "Agranulozytose. Bei Fieber oder Halsschmerzen sofort Blutbild und Absetzen."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Thyreostatikum im ersten Trimenon der Schwangerschaft?",
+  "back": "Propylthiouracil, weil Thiamazol Fehlbildungen verursachen kann."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Therapie der thyreotoxischen Krise?",
+  "back": "Intensivstation, Thyreostatikum hochdosiert intravenös, Propranolol, Glukokortikoid, Flüssigkeit und Kühlung. Jod erst nach dem Thyreostatikum."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Warum kein Aspirin bei thyreotoxischer Krise?",
+  "back": "Salicylate verdrängen Schilddrüsenhormone aus der Eiweißbindung. Fieber wird mit Paracetamol gesenkt."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Gefahr jodhaltiger Kontrastmittel bei Schilddrüsenautonomie?",
+  "back": "Jodinduzierte Hyperthyreose bis zur thyreotoxischen Krise. Ggf. Prophylaxe mit Thiamazol und Perchlorat."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Laborbild der primären Hypothyreose?",
+  "back": "TSH erhöht, freies T4 erniedrigt."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Wichtigster Antikörper bei Hashimoto-Thyreoiditis?",
+  "back": "Antikörper gegen Thyreoperoxidase (TPO-AK)."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Levothyroxin: richtige Einnahme?",
+  "back": "Morgens nüchtern mit Wasser, 30 bis 60 Minuten vor dem Frühstück, vier Stunden Abstand zu Kalzium und Eisen."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Levothyroxin bei älteren Patienten mit KHK?",
+  "back": "Niedrig beginnen (12,5 bis 25 µg) und langsam steigern, um Angina und Arrhythmien zu vermeiden."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Myxödemkoma: Therapie?",
+  "back": "Intravenöses Levothyroxin plus Hydrocortison, vorsichtige Erwärmung, Intensivüberwachung."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Wann wird eine subklinische Hypothyreose behandelt?",
+  "back": "Meist bei TSH über 10 mU/l, bei Symptomen oder Kinderwunsch. Sonst Kontrolle."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Erster Schritt beim Schilddrüsenknoten?",
+  "back": "TSH und Sonografie. Bei niedrigem TSH folgt die Szintigrafie, bei suspektem kalten Knoten die Feinnadelpunktion."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Tumormarker des medullären Schilddrüsenkarzinoms?",
+  "back": "Calcitonin. Ausschluss von Phäochromozytom vor der OP wegen MEN 2."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Tumormarker in der Nachsorge des papillären Karzinoms?",
+  "back": "Thyreoglobulin nach totaler Thyreoidektomie und Radiojodtherapie."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Subakute Thyreoiditis de Quervain: Befunde?",
+  "back": "Schmerzhafte Schilddrüse nach Infekt, hohe Blutsenkung, fehlende Speicherung. Therapie: NSAR oder Prednisolon."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Komplikationen der Thyreoidektomie?",
+  "back": "Rekurrensparese mit Heiserkeit, Hypoparathyreoidismus mit Hypokalzämie, Nachblutung."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Hypokalzämie-Zeichen am Körper?",
+  "back": "Perioraler Kribbeln, Chvostek- und Trousseau-Zeichen, Tetanie. Therapie akut: Kalziumglukonat intravenös."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Labor bei Morbus Addison?",
+  "back": "Hyponatriämie, Hyperkaliämie, Hypoglykämie, erhöhtes ACTH und niedriges Cortisol."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Akute Therapie der Addison-Krise?",
+  "back": "Hydrocortison 100 mg intravenös, isotone Kochsalzlösung, Glukose bei Hypoglykämie."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Screening bei Cushing-Verdacht?",
+  "back": "1-mg-Dexamethason-Hemmtest, nächtliches Speichelcortisol oder freies Cortisol im 24-Stunden-Urin."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Screening bei Hyperaldosteronismus (Conn)?",
+  "back": "Aldosteron-Renin-Quotient. Typisch: Hypertonie und Hypokaliämie."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Diagnostik und Vorbehandlung beim Phäochromozytom?",
+  "back": "Metanephrine im Plasma oder Urin. Vor der OP zuerst Alphablocker, danach Betablocker."
+ },
+ {
+  "domain": "en_schilddruese_nebenniere",
+  "front": "Therapie des Prolaktinoms und Hypophysenapoplexie?",
+  "back": "Prolaktinom: Dopaminagonist (Cabergolin). Apoplexie: Hydrocortison intravenös und neurochirurgische Beurteilung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Klinik der Schenkelhalsfraktur",
+  "back": "Verkürztes, außenrotiertes Bein, Schmerz in der Leiste, Unfähigkeit zum Anheben des Beins."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Therapie der dislozierten Schenkelhalsfraktur beim alten Patienten",
+  "back": "Endoprothese möglichst innerhalb von 24 Stunden, frühe Mobilisation."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Komplikation der dislozierten Schenkelhalsfraktur beim Jüngeren",
+  "back": "Hüftkopfnekrose und Pseudarthrose, daher dringliche Versorgung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Colles-Fraktur: Merkmale",
+  "back": "Distale Radiusfraktur vom Extensionstyp mit Dorsalverkippung und Bajonettstellung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Smith-Fraktur",
+  "back": "Distale Radiusfraktur vom Flexionstyp mit Volarverkippung nach Sturz auf die flektierte Hand."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Skaphoidfraktur: Hinweise und Gefahren",
+  "back": "Druckschmerz in der Tabatière, Röntgenbild anfangs oft unauffällig, Gefahr der Nekrose des proximalen Pols."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Monteggia- und Galeazzi-Fraktur",
+  "back": "Monteggia: Ulnaschaft mit luxiertem Radiusköpfchen. Galeazzi: Radiusschaft mit Luxation im distalen Radioulnargelenk."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Weber-Klassifikation",
+  "back": "A: Fibulafraktur unter der Syndesmose. B: auf Höhe der Syndesmose. C: über der Syndesmose mit Syndesmosenverletzung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Ottawa Ankle Rules",
+  "back": "Röntgen bei Druckschmerz am Malleolus oder Unfähigkeit, direkt nach dem Trauma und in der Notaufnahme vier Schritte zu gehen."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Erstversorgung einer offenen Fraktur",
+  "back": "Steril abdecken, Antibiotika möglichst innerhalb der ersten Stunde, Tetanusschutz prüfen, operatives Débridement."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Einteilung offener Frakturen",
+  "back": "Gustilo-Anderson: nach Wundgröße, Weichteilschaden und Kontamination."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Zeichen des Kompartmentsyndroms",
+  "back": "Starker Schmerz, pralle Schwellung, Schmerz bei passiver Dehnung, Pulse oft erhalten."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Therapie des Kompartmentsyndroms",
+  "back": "Notfall-Fasziotomie zur Druckentlastung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Druckkriterium für das Kompartmentsyndrom",
+  "back": "Diastolischer Druck minus Kompartmentdruck unter 30 mmHg."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Fettembolie-Syndrom",
+  "back": "Ein bis drei Tage nach Frakturen langer Knochen: Dyspnoe, Verwirrtheit, Petechien."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Vordere Schulterluxation: Merkmale und Gefahr",
+  "back": "Federnd fixierter Arm in Abduktion, abgeflachte Schulter, Gefahr der Läsion des Nervus axillaris."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Hill-Sachs- und Bankart-Läsion",
+  "back": "Hill-Sachs: Impression am Humeruskopf. Bankart: Abriss des vorderen unteren Labrum glenoidale."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Hintere Hüftluxation",
+  "back": "Bein verkürzt, innenrotiert und adduziert, Dashboard-Trauma, Notfallreposition wegen Nekrose- und Ischiasgefahr."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Tests für das vordere Kreuzband",
+  "back": "Lachman-Test und vordere Schublade."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Unhappy Triad",
+  "back": "Vorderes Kreuzband, mediales Seitenband und Innenmeniskus."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Meniskuszeichen",
+  "back": "McMurray-Test, Steinmann-Zeichen, Einklemmung und Gelenkspaltschmerz."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "DXA-Diagnose der Osteoporose",
+  "back": "T-Wert von minus 2,5 oder niedriger."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Basistherapie der Osteoporose",
+  "back": "Kalzium und Vitamin D, körperliche Aktivität, medikamentöse Therapie nach Risiko."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Septische Arthritis: Befunde und Therapie",
+  "back": "Trübes Punktat mit sehr hoher Leukozytenzahl, Notfall, Spülung und Antibiotika nach Probenentnahme."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Gicht und Pseudogicht im Punktat",
+  "back": "Gicht: nadelförmige, negativ doppelbrechende Uratkristalle. Pseudogicht: rhomboide, positiv doppelbrechende Kalziumpyrophosphatkristalle."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Gichtanfall: Therapie",
+  "back": "NSAR, Colchicin oder Glukokortikoid, Harnsäuresenker erst nach dem Anfall."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Suprakondyläre Humerusfraktur beim Kind",
+  "back": "Häufigste kindliche Ellenbogenfraktur, Gefahr von Gefäßverletzung und Volkmann-Kontraktur."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Salter-Harris-Typ II",
+  "back": "Fraktur durch die Wachstumsfuge mit metaphysärem Keil, häufigster Typ."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Epiphyseolysis capitis femoris",
+  "back": "Jugendliche, oft übergewichtig, Knieschmerz als Ausstrahlung, Drehmann-Zeichen, operative Fixierung."
+ },
+ {
+  "domain": "tr_frakturen_ortho",
+  "front": "Thompson-Test",
+  "back": "Beim Wadendrücken fehlt die Plantarflexion bei Achillessehnenruptur."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "ABCDE-Schema",
+  "back": "Airway mit HWS-Schutz, Breathing, Circulation mit Blutungskontrolle, Disability, Exposure mit Wärmeerhalt."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Glasgow Coma Scale: Teilwerte",
+  "back": "Augen 1 bis 4, verbal 1 bis 5, motorisch 1 bis 6, Summe 3 bis 15."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Einteilung des SHT nach GCS",
+  "back": "Leicht 13 bis 15, mittelschwer 9 bis 12, schwer 8 oder weniger."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Epidurales Hämatom",
+  "back": "Linsenförmig, Arteria meningea media, freies Intervall, Schläfenfraktur."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Subdurales Hämatom",
+  "back": "Sichelförmig, Brückenvenen, häufig bei älteren Menschen und Antikoagulation."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Cushing-Trias",
+  "back": "Hypertonie, Bradykardie und unregelmäßige Atmung bei Hirndruck."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Zerebraler Perfusionsdruck",
+  "back": "CPP gleich MAP minus ICP, Ziel etwa 60 bis 70 mmHg."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Beatmungsziel beim SHT",
+  "back": "Normoventilation mit pCO2 35 bis 40 mmHg, Hyperventilation nur kurzzeitig bei Einklemmung."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Zeichen der Schädelbasisfraktur",
+  "back": "Brillenhämatom, Hämatotympanon, Liquorrhoe, Battle-Zeichen."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Tranexamsäure beim Trauma",
+  "back": "1 g über 10 Minuten, danach 1 g über 8 Stunden, innerhalb von 3 Stunden beginnen."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Blutungsklasse III nach ATLS",
+  "back": "30 bis 40 Prozent Blutverlust, Hypotonie, Tachykardie, Verwirrtheit."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Permissive Hypotension",
+  "back": "Systolisch etwa 80 bis 90 mmHg bei unkontrollierter Blutung ohne SHT."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Letale Trias",
+  "back": "Hypothermie, Azidose und Koagulopathie."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Massivtransfusion",
+  "back": "Erythrozyten, Plasma und Thrombozyten in ausgewogenem Verhältnis, etwa 1 zu 1 zu 1."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Beckengurt",
+  "back": "Wird über den Trochanteren angelegt, nicht über den Beckenkämmen."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Blut am Meatus bei Beckenfraktur",
+  "back": "Harnröhrenverletzung vermuten, keinen transurethralen Katheter legen."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "FAST-Fenster",
+  "back": "Perikard, Morison-Raum, Milzloge, kleines Becken."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Beck-Trias",
+  "back": "Hypotonie, gestaute Halsvenen, leise Herztöne bei Perikardtamponade."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Spannungspneumothorax",
+  "back": "Klinische Diagnose, sofortige Entlastung durch Nadeldekompression oder Thorakostomie."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Instabiler Thorax",
+  "back": "Mindestens drei Rippen an zwei Stellen gebrochen, paradoxe Atmung, Lungenkontusion."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Indikation Thorakotomie bei Hämatothorax",
+  "back": "Initial über 1500 ml oder über 200 ml pro Stunde anhaltend."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Injury Severity Score",
+  "back": "Summe der Quadrate der drei höchsten AIS-Werte aus verschiedenen Regionen, ab 16 schwer."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "NEXUS-Kriterien",
+  "back": "Keine Mittellinien-Druckschmerzhaftigkeit, kein Defizit, wach, nicht intoxikiert, keine ablenkende Verletzung."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Neurogener Schock",
+  "back": "Hypotonie und Bradykardie bei warmer Haut durch Sympathikusausfall, oberhalb von Th6."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Spinaler Schock",
+  "back": "Vorübergehende schlaffe Lähmung mit Areflexie, Ende bei wiederkehrendem Bulbocavernosus-Reflex."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Brown-Séquard-Syndrom",
+  "back": "Ipsilateral Motorik und Tiefensensibilität, kontralateral Schmerz und Temperatur."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Kaudasyndrom",
+  "back": "Reithosenanästhesie, Blasen-Mastdarm-Störung, Notfall-MRT und Dekompression."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Autonome Dysreflexie",
+  "back": "Hypertonie, Kopfschmerz, Bradykardie bei Läsion über Th6, Auslöser oft volle Blase."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Dens-Fraktur Typ II",
+  "back": "Basis des Dens, häufigster Typ, hohes Pseudarthroserisiko."
+ },
+ {
+  "domain": "tr_polytrauma_wirbelsaeule",
+  "front": "Chance-Fraktur",
+  "back": "Flexions-Distraktions-Fraktur durch Beckengurt, häufig mit Darmverletzung."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Hämodynamik beim hypovolämischen Schock?",
+  "back": "Niedrige Vorlast, niedriges Herzzeitvolumen, hoher peripherer Widerstand, kalte Haut."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Hämodynamik beim septischen Schock (früh)?",
+  "back": "Niedriger peripherer Widerstand, warme Haut, Herzzeitvolumen zunächst normal oder hoch."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Welche Schockformen gehören zum Verteilungsschock?",
+  "back": "Septischer, anaphylaktischer und neurogener Schock."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Beispiele für obstruktiven Schock?",
+  "back": "Spannungspneumothorax, Herzbeuteltamponade und massive Lungenembolie."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Beck-Trias?",
+  "back": "Hypotonie, gedämpfte Herztöne und gestaute Halsvenen bei Herzbeuteltamponade."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Neurogener Schock: Leitzeichen?",
+  "back": "Hypotonie mit Bradykardie und warmer Haut nach hoher Rückenmarkverletzung."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Schockindex?",
+  "back": "Herzfrequenz geteilt durch systolischen Druck; normal 0,5 bis 0,7, über 1 spricht für Schock."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "ATLS-Blutverlustklassen?",
+  "back": "I unter 15 Prozent, II 15 bis 30, III 30 bis 40, IV über 40 Prozent des Blutvolumens."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Tranexamsäure beim Trauma?",
+  "back": "So früh wie möglich, innerhalb von 3 Stunden, senkt die Sterblichkeit bei Blutung."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Massivtransfusion, Verhältnis?",
+  "back": "Ausgewogene Gabe von Erythrozytenkonzentraten, Plasma und Thrombozyten, etwa 1:1:1."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Permissive Hypotonie?",
+  "back": "Niedriger Zieldruck bei unkontrollierter Blutung (systolisch etwa 80 bis 90 mmHg) bis zur chirurgischen Blutstillung, nicht bei Schädel-Hirn-Trauma."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Letale Trias beim Trauma?",
+  "back": "Hypothermie, Azidose und Gerinnungsstörung."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Sepsis-3-Definition?",
+  "back": "Lebensbedrohliche Organdysfunktion durch fehlregulierte Wirtsantwort auf Infektion, SOFA-Anstieg um mindestens 2."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "qSOFA-Kriterien?",
+  "back": "Atemfrequenz mindestens 22/min, veränderte Vigilanz, systolischer Druck höchstens 100 mmHg."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Septischer Schock nach Sepsis-3?",
+  "back": "Vasopressorbedarf für MAP von mindestens 65 mmHg und Laktat über 2 mmol/l trotz ausreichender Volumengabe."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Initiale Volumengabe bei sepsisinduzierter Hypoperfusion?",
+  "back": "Mindestens 30 ml/kg Kristalloid in den ersten 3 Stunden."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Antibiotikabeginn im septischen Schock?",
+  "back": "Innerhalb von 1 Stunde, Blutkulturen vorher, wenn dies keine relevante Verzögerung bedeutet."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Vasopressor der ersten Wahl im septischen Schock?",
+  "back": "Noradrenalin mit Ziel-MAP von mindestens 65 mmHg."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Ergänzende Vasopressoren und Steroid im Schock?",
+  "back": "Vasopressin als Zusatz, Hydrocortison etwa 200 mg pro Tag bei anhaltendem Bedarf."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Volumenlösung der Wahl bei Sepsis?",
+  "back": "Balancierte Kristalloide, keine Hydroxyethylstärke."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Mittlerer arterieller Druck, Formel?",
+  "back": "(Systolisch plus zweimal diastolisch) geteilt durch 3."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Mindestziel der Urinausscheidung im Schock?",
+  "back": "Etwa 0,5 ml/kg/h."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Erstlinientherapie bei Anaphylaxie?",
+  "back": "Adrenalin intramuskulär, 0,3 bis 0,5 mg beim Erwachsenen, anterolateraler Oberschenkel."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Adrenalindosis beim Kind (Anaphylaxie)?",
+  "back": "0,01 mg/kg intramuskulär, maximal 0,5 mg."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Ring-Messmer Grad III?",
+  "back": "Lebensbedrohliche Reaktion mit Bronchospasmus, Schock oder Bewusstseinsverlust."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Zeitpunkt der Tryptasebestimmung?",
+  "back": "Etwa 1 bis 2 Stunden nach Symptombeginn."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Therapie der Meningokokkensepsis?",
+  "back": "Sofort Ceftriaxon und Volumen; eine Lumbalpunktion darf die Antibiotikagabe nicht verzögern."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Nekrotisierende Fasziitis: Therapie?",
+  "back": "Dringliches chirurgisches Débridement plus Breitspektrumantibiotika mit Clindamycin."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Intraossärer Zugang, wann?",
+  "back": "Wenn ein venöser Zugang im Notfall nicht rasch gelingt, etwa proximale Tibia oder Humerus."
+ },
+ {
+  "domain": "sh_schock_sepsis",
+  "front": "Addison-Krise, Soforttherapie?",
+  "back": "Hydrocortison 100 mg intravenös plus Kochsalzinfusion."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Kompressionsfrequenz und Tiefe beim Erwachsenen",
+  "back": "100 bis 120 pro Minute, 5 bis 6 cm Tiefe, vollständige Entlastung."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Verhältnis Kompression zu Beatmung beim Erwachsenen",
+  "back": "30 zu 2."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Verhältnis beim Kind mit zwei Helfern",
+  "back": "15 zu 2, nach 5 initialen Beatmungen."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Erste Maßnahme bei Kammerflimmern",
+  "back": "Sofortige Defibrillation, danach 2 Minuten Kompression."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Adrenalin im Reanimationsalgorithmus bei Kammerflimmern",
+  "back": "1 mg nach dem dritten Schock, danach alle 3 bis 5 Minuten."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Amiodaron bei Kammerflimmern",
+  "back": "300 mg nach dem dritten Schock, 150 mg nach dem fünften Schock."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Adrenalin bei Asystolie oder PEA",
+  "back": "1 mg so früh wie möglich, dann alle 3 bis 5 Minuten."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Verdünnung von Adrenalin zur Reanimation",
+  "back": "1 mg in 10 ml, also 0,1 mg pro ml."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Elektrodenposition bei Defibrillation",
+  "back": "Rechts unterhalb der Klavikula und linke mittlere Axillarlinie."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Die 4 H",
+  "back": "Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie, Hypothermie."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Die 4 T",
+  "back": "Thrombose, Tamponade, Toxine, Spannungspneumothorax."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Adrenalin bei Anaphylaxie",
+  "back": "0,5 mg intramuskulär in den lateralen Oberschenkel, Wiederholung nach 5 bis 15 Minuten."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Pulskontrolle während Reanimation",
+  "back": "Höchstens 10 Sekunden, bei Unsicherheit weiter komprimieren."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Zielsättigung nach ROSC",
+  "back": "94 bis 98 Prozent."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Frühester Zeitpunkt der neurologischen Prognose",
+  "back": "72 Stunden nach ROSC, multimodal ohne Sedativa."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Hypothermie und Defibrillation",
+  "back": "Bis zu 3 Schocks, weitere erst über 30 Grad Celsius."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Hyperkaliämie im Stillstand",
+  "back": "Kalziumchlorid 10 Prozent 10 ml intravenös."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Torsade de pointes",
+  "back": "Magnesium 2 g intravenös, QT-verlängernde Substanzen absetzen."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Instabile Tachykardie",
+  "back": "Synchronisierte Kardioversion."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Symptomatische Bradykardie",
+  "back": "Atropin 0,5 mg bis maximal 3 mg, dann Pacing oder Katecholamine."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Ertrinken: Besonderheit",
+  "back": "Hypoxie ist die Ursache, daher zuerst 5 Beatmungen."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Opioid-Intoxikation",
+  "back": "Atemweg sichern, Naloxon titriert."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Alternativer Zugang im Stillstand",
+  "back": "Intraossär."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Kapnografie bei Reanimation",
+  "back": "Tubuslage, Kompressionsqualität, plötzlicher Anstieg bei ROSC."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Schwangere im Kreislaufstillstand",
+  "back": "Uterus nach links verlagern, Reanimation nach Standard."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Sichere Todeszeichen",
+  "back": "Totenflecken, Totenstarre, Fäulnis, mit dem Leben nicht vereinbare Verletzungen."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "§ 323c StGB",
+  "back": "Unterlassene Hilfeleistung bei Unglücksfällen."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Fremdkörperverlegung beim Hustenden",
+  "back": "Zum Husten auffordern; bei Ineffektivität 5 Rückenschläge, dann Heimlich-Handgriff."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "ICD und Defibrillation",
+  "back": "Pads mit mehr als 8 cm Abstand zum Aggregat, Schock nicht verzögern."
+ },
+ {
+  "domain": "sh_reanimation_notfall",
+  "front": "Lungenembolie im Stillstand",
+  "back": "Systemische Lyse und verlängerte Reanimation über 60 bis 90 Minuten."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Antidot bei Marcumar-Überdosierung mit Blutung?",
+  "back": "Vitamin K (Phytomenadion) plus Prothrombinkomplexkonzentrat (PPSB) bei schwerer Blutung."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Antidot bei Heparin?",
+  "back": "Protamin, etwa 1 mg pro 100 IE Heparin."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Therapie schwerer Blutung unter Phenprocoumon?",
+  "back": "Prothrombinkomplex-Konzentrat plus Vitamin K intravenös."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Cockcroft-Gault-Formel?",
+  "back": "(140 minus Alter) mal Gewicht in kg geteilt durch (72 mal Kreatinin in mg/dl), bei Frauen mal 0,85."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Metformin und Niere?",
+  "back": "Kontraindiziert bei eGFR unter 30 ml/min, Dosisreduktion bei 30 bis 44."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Heparin: Antidot?",
+  "back": "Protamin, bindet Heparin im Verhältnis etwa 1:1; bei niedermolekularem Heparin nur teilweise wirksam."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Simvastatin und Clarithromycin?",
+  "back": "CYP3A4-Hemmung, Spiegel steigen, Gefahr von Myopathie und Rhabdomyolyse."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Amiodaron und Phenprocoumon?",
+  "back": "INR steigt, Dosis meist reduzieren und häufiger kontrollieren."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Digitalisintoxikation: Zeichen und Risiko?",
+  "back": "Übelkeit, Gelbsehen, Bradykardie und Arrhythmien. Hypokaliämie begünstigt. Antidot Digitalis-Antitoxin."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Sildenafil und Nitrate?",
+  "back": "Kontraindiziert wegen schwerer Hypotonie."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Morphin bei Niereninsuffizienz?",
+  "back": "Morphin-6-Glukuronid kumuliert, besser Hydromorphon oder Fentanyl."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Naloxon: Besonderheit?",
+  "back": "Kurze Wirkdauer, kürzer als viele Opioide. Titrieren, überwachen, ggf. wiederholen."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Opioide und Darm?",
+  "back": "Prophylaktisch ein Laxans geben, gegen Obstipation entsteht keine Toleranz."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "BtM-Rezept: Aufbau?",
+  "back": "Drei Teile. Teile I und II gehen an die Apotheke, Teil III bleibt drei Jahre beim Arzt."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Gültigkeit BtM-Rezept?",
+  "back": "Acht Tage ab Ausstellung."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Gültigkeit Kassenrezept und Privatrezept?",
+  "back": "Kassenrezept 28 Tage, Privatrezept in der Regel drei Monate."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Praxisbedarf an Betäubungsmitteln?",
+  "back": "Bezug mit BtM-Anforderungsschein, nicht mit dem Patientenrezept."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Voraussetzungen Off-Label-Use?",
+  "back": "Schwere Erkrankung, keine zugelassene Alternative, begründete Erfolgsaussicht, Aufklärung des Patienten."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Meldung von Nebenwirkungen?",
+  "back": "An die Arzneimittelkommission der deutschen Ärzteschaft, nach Berufsordnung."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "ACE-Hemmer und Sacubitril/Valsartan?",
+  "back": "Mindestens 36 Stunden Abstand wegen Angioödem-Risiko."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Typische Amiodaron-Nebenwirkungen?",
+  "back": "Schilddrüsenstörung, Lungenfibrose, Lebertoxizität, Hornhautablagerungen, Photosensibilität."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Clopidogrel und Protonenpumpenhemmer?",
+  "back": "Omeprazol hemmt CYP2C19 und kann die Wirkung mindern, Pantoprazol bevorzugen."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Steady State nach wie vielen Halbwertszeiten?",
+  "back": "Nach etwa fünf Halbwertszeiten."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Apixaban Dosisreduktion bei Vorhofflimmern?",
+  "back": "2,5 mg zweimal täglich bei mindestens zwei von drei: Alter ab 80, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "pharma_arzneimittel",
+  "front": "Antikoagulation bei mechanischer Herzklappe?",
+  "back": "Vitamin-K-Antagonist, DOAK sind kontraindiziert. INR-Ziel je nach Position, Mitralklappe etwa 3,0."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Rechtfertigende Indikation",
+  "back": "Ärztliche Abwägung von Nutzen und Strahlenrisiko durch einen Arzt mit Fachkunde im Strahlenschutz vor jeder Anwendung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "ALARA",
+  "back": "Dosis so niedrig wie vernünftigerweise erreichbar halten, ohne die Diagnostik zu gefährden."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Grenzwert effektive Dosis beruflich Exponierter",
+  "back": "20 mSv pro Kalenderjahr. Für die Bevölkerung 1 mSv pro Jahr."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Schwangere im Strahlenbereich",
+  "back": "Ab Mitteilung gilt ein Grenzwert von 1 mSv für das ungeborene Kind bis zum Ende der Schwangerschaft."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Gültigkeit der Fachkunde im Strahlenschutz",
+  "back": "Aktualisierung mindestens alle fünf Jahre durch anerkannten Kurs oder Fortbildung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Abstandsquadratgesetz",
+  "back": "Die Dosisleistung nimmt mit dem Quadrat der Entfernung ab. Doppelter Abstand bedeutet ein Viertel."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Erste Bildgebung bei Nierenkolik",
+  "back": "Sonografie auf Harnstau, strahlenfrei. CT nur bei unklarem Befund oder Komplikation."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Erste Bildgebung bei Kind mit Appendizitisverdacht",
+  "back": "Sonografie des Abdomens, da Kinder strahlensensibler sind."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "FAST",
+  "back": "Fokussierte Sonografie bei Trauma: freie Flüssigkeit in Abdomen, Perikard und Thorax."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Nativ-CT bei Subarachnoidalblutung",
+  "back": "Native Schädel-CT in den ersten Stunden hochsensitiv, ohne Kontrastmittel."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Spannungspneumothorax und Bildgebung",
+  "back": "Klinische Diagnose. Sofort entlasten, nicht auf Röntgen warten."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Freie Luft unter dem Zwerchfell",
+  "back": "Zeichen der Hohlorganperforation auf der Thoraxaufnahme im Stehen."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "CT-Angiografie der Aorta",
+  "back": "Methode der Wahl bei Verdacht auf Aortendissektion beim stabilen Patienten."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "MRT: Kontraindikationen",
+  "back": "Nicht MRT-taugliche Schrittmacher, Metallsplitter im Auge, schwere Klaustrophobie ohne Sedierung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Jodhaltiges Kontrastmittel: Risiken",
+  "back": "Kontrastmittelinduzierte Nephropathie, Allergie, thyreotoxische Krise bei manifester Hyperthyreose."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Gadolinium und Niere",
+  "back": "Bei eGFR unter 30 Risiko einer nephrogenen systemischen Fibrose. Makrozyklische Präparate bevorzugen."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Anaphylaxie nach Kontrastmittel",
+  "back": "Gabe stoppen, Adrenalin intramuskulär, Atemweg und Kreislauf sichern, Volumen."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Dosis Röntgen-Thorax versus CT-Thorax",
+  "back": "Röntgen etwa 0,1 mSv, CT-Thorax mehrere mSv."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Natürliche Strahlung in Deutschland",
+  "back": "Im Mittel etwa 2 bis 3 mSv pro Jahr."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Rückenschmerz ohne Warnzeichen",
+  "back": "Keine rechtfertigende Indikation für Röntgen. Bildgebung bei Red Flags wie Trauma, Fieber, Ausfällen."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Approbation",
+  "back": "Unbefristete staatliche Erlaubnis zur Ausübung des Arztberufs nach der Bundesärzteordnung."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Berufserlaubnis",
+  "back": "Befristete, widerrufliche Erlaubnis zur ärztlichen Tätigkeit, bei ausländischer Ausbildung oft unter Aufsicht."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Zuständig für Prüfung der Unterlagen in BW",
+  "back": "Das Regierungspräsidium Stuttgart."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Durchführung der Kenntnisprüfung in BW",
+  "back": "Landesärztekammer Baden-Württemberg, seit 1. Februar 2025."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Format der Kenntnisprüfung",
+  "back": "Mündlich und praktisch, deutsch, ein Tag, vor staatlicher Prüfungskommission."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Wiederholung der Kenntnisprüfung",
+  "back": "Insgesamt zweimal möglich."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Gebühr der Kenntnisprüfung in BW",
+  "back": "Derzeit 1.100 Euro."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Ladungsfrist",
+  "back": "Spätestens fünf Kalendertage vor dem Termin, keine Verschiebung."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Krankheit am Prüfungstag",
+  "back": "Sofort Attest mit Diagnose und Aussage zur Prüfungsfähigkeit."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Kenntnisprüfung oder Gutachten",
+  "back": "Die Wahl ist nach vier Wochen verbindlich."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Zeichen sicheren Todes",
+  "back": "Totenflecke, Totenstarre, Fäulnis, mit dem Leben nicht vereinbare Verletzungen."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Totenflecke: Beginn",
+  "back": "Nach etwa 20 bis 30 Minuten sichtbar."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Todesarten auf dem Leichenschauschein",
+  "back": "Natürlich, nicht natürlich, ungeklärt."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Anhalt für nicht natürlichen Tod",
+  "back": "Polizei verständigen, keine natürliche Todesart bescheinigen."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Schweigepflicht nach dem Tod",
+  "back": "Sie besteht über den Tod des Patienten hinaus fort."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Rechtsgrundlage der Schweigepflicht",
+  "back": "Paragraf 203 Strafgesetzbuch, ergänzt durch Berufsordnung."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Rechtfertigender Notstand",
+  "back": "Paragraf 34 StGB: Offenbarung erlaubt, wenn ein höherwertiges Gut anders nicht geschützt werden kann."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Aufklärung nach BGB",
+  "back": "Mündlich, rechtzeitig, verständlich, mit Risiken, Alternativen und Erfolgsaussichten (Paragraf 630e)."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Mutmaßliche Einwilligung",
+  "back": "Gilt, wenn die Einwilligung nicht einholbar und die Maßnahme unaufschiebbar ist."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Aufbewahrung der Patientenakte",
+  "back": "Zehn Jahre nach Abschluss der Behandlung (Paragraf 630f BGB)."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Einsicht in die Patientenakte",
+  "back": "Recht des Patienten nach Paragraf 630g BGB, Kopien gegen Kostenerstattung."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Beweislastumkehr",
+  "back": "Bei grobem Behandlungsfehler wird der Ursachenzusammenhang vermutet (Paragraf 630h BGB)."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Unterlassene Hilfeleistung",
+  "back": "Paragraf 323c StGB: Hilfe bei Unglücksfällen, soweit erforderlich und zumutbar."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Patientenverfügung",
+  "back": "Schriftliche Festlegung von Behandlungswünschen eines Volljährigen für den Fall der Einwilligungsunfähigkeit."
+ },
+ {
+  "domain": "recht_berufsrecht_bw",
+  "front": "Fachsprachenprüfung und Kenntnisprüfung",
+  "back": "Zwei getrennte Prüfungen: Sprache einerseits, medizinisches Wissen andererseits."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Gliederung des Patientenberichts",
+  "back": "Anamnese, Befund, Diagnose, Therapieplan, Prognose und Epikrise."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Epikrise",
+  "back": "Zusammenfassende ärztliche Beurteilung von Verlauf, Diagnose und weiterem Vorgehen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Eingangssatz einer Fallvorstellung",
+  "back": "Alter, Geschlecht, Leitsymptom und Hauptdiagnose in einem Satz, danach geordnet weiter."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "SPIKES",
+  "back": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy/Summary: sechs Schritte zum Überbringen schlechter Nachrichten."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "NURSE",
+  "back": "Naming, Understanding, Respecting, Supporting, Exploring: Technik zum Umgang mit Gefühlen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Teach-back",
+  "back": "Der Patient wiederholt das Besprochene in eigenen Worten, um das Verständnis zu prüfen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "SBAR",
+  "back": "Situation, Background, Assessment, Recommendation: strukturierte Übergabe oder Notfallmeldung."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Gliederung der Patientenvorstellung",
+  "back": "Persönliche Daten, Beschwerden, Anamnese, Befund, Verdachtsdiagnose, Differenzialdiagnosen, Diagnostik und Therapieplan."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Fachgespräch mit der Kommission",
+  "back": "Nach der Vorstellung fragen die Prüfer zu Differenzialdiagnosen, Medikamenten, Notfällen und Rechtsfragen nach."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Patientenverfügung und Vorsorgevollmacht",
+  "back": "Verfügung legt Behandlungswünsche fest, Vollmacht benennt die vertretende Person."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Schweigepflicht gegenüber Angehörigen",
+  "back": "Auskünfte nur mit Einwilligung des Patienten oder bei gesetzlicher Ausnahme."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Dolmetscher im Gespräch",
+  "back": "Qualifizierte Sprachmittlung, keine minderjährigen Kinder. Aufklärung bleibt ärztliche Aufgabe."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Offene Fragen",
+  "back": "Fragen wie: Was führt Sie zu uns? Sie lassen den Patienten frei erzählen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Sprache beim Patientengespräch",
+  "back": "Verständliche, wertschätzende Alltagssprache, Fachbegriffe erklären, aktiv zuhören und zusammenfassen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Zuständigkeit Kenntnisprüfung in BW",
+  "back": "Landesärztekammer Baden-Württemberg führt die Prüfung durch. Das RP Stuttgart prüft Unterlagen und meldet an."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Wiederholungen der Kenntnisprüfung",
+  "back": "Insgesamt zweimal wiederholbar."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Körperliche Untersuchung in der Prüfung",
+  "back": "Systematisch und mit Ankündigung am Patienten durchführen, Befunde laut benennen und Hygiene beachten."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Abschluss der Patientenvorstellung",
+  "back": "Offene Fragen klären, Vorgehen mit dem Patienten besprechen und die Kommission um Rückfragen bitten."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Gebühr der Kenntnisprüfung",
+  "back": "Derzeit 1.100 Euro laut den vorliegenden Angaben. Vor Anmeldung aktuell prüfen."
+ },
+ {
+  "domain": "ablauf_patientenvorstellung",
+  "front": "Umgang mit Wissenslücken in der Prüfung",
+  "back": "Offen benennen, sicheres Wissen nennen und Vorgehen zur Klärung vorschlagen. Nichts erfinden."
+ }
+]
